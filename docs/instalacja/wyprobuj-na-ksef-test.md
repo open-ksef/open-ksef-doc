@@ -72,11 +72,11 @@ Po chwili faktura ma status **Przyjęta w KSeF**, numer KSeF, a potem UPO. Pobie
 3. Przy wybranej firmie B kliknij **Pobierz z KSeF**.
 4. Otwórz **Otrzymane**. Na liście jest faktura od firmy A.
 
-## Token na KSeF TEST po 2026 roku
+## Ważność tokenu na KSeF TEST
 
-Testowa Aplikacja Podatnika generuje tokeny „do 31 grudnia 2026 r.” ([strona wersji testowej](https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/aplikacja-podatnika-ksef-20-wersja-testowa/)). Ministerstwo Finansów zapowiedziało, że tokeny zostaną utrzymane bezterminowo, a rozporządzenie zostanie znowelizowane ([Certyfikaty KSeF](https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/certyfikaty-ksef/), sekcja „Certyfikaty KSeF a tokeny”, zmodyfikowano 01.09.2026). Do czasu nowelizacji obowiązuje termin 31 grudnia 2026 r.
+Token wygenerowany na KSeF TEST od 8 listopada 2026 r. jest ważny 90 dni ([dokumentacja API KSeF TEST](https://api-test.ksef.mf.gov.pl/docs/v2/)). Potem wygeneruj nowy jak w kroku 3 i podmień go w OpenKSeF. Tokeny produkcyjne: [Ważność](../token-ksef#ważność).
 
-Jeśli testowa Aplikacja Podatnika przestanie generować tokeny, użyj [certyfikatu KSeF](../certyfikat-ksef). Po logowaniu testowym możesz złożyć wniosek o certyfikat (sprawdzone 20.11.2026, wersja 2.5.6):
+Zamiast tokenu możesz użyć [certyfikatu KSeF](../certyfikat-ksef). Po logowaniu testowym możesz złożyć wniosek o certyfikat (sprawdzone 20.11.2026, wersja 2.5.6):
 
 1. Zaloguj się jak w kroku 3.
 2. W menu wybierz **Certyfikaty** > **Wnioskuj o certyfikat**. Wpisz nazwę i hasło, kliknij **Generuj**. Przeglądarka zapisze plik klucza `.key`.

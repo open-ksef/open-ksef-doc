@@ -43,9 +43,14 @@ Certyfikat KSeF działa zamiast tokenu przy pobieraniu i wysyłce faktur. Certyf
 
 ## Ważność
 
-Token ma termin ważności w przepisach: 31 grudnia 2026 r. Ministerstwo Finansów zapowiedziało, że tokeny zostaną utrzymane bezterminowo, a rozporządzenie zostanie znowelizowane ([Certyfikaty KSeF](https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/certyfikaty-ksef/), sekcja „Certyfikaty KSeF a tokeny”, zmodyfikowano 01.09.2026). Szczegóły: [Ważność tokenu](wystawianie-faktur#token-ksef). Zapasowa droga, niezależna od tego terminu: [Certyfikat KSeF](certyfikat-ksef#ważność-i-odnowienie).
+Logowanie tokenem działa także po 2026 roku ([Dz.U. 2026 poz. 1771](https://api.sejm.gov.pl/eli/acts/DU/2026/1771/text.pdf)). Każdy token ma jednak termin ważności:
 
-Token przestaje działać, gdy unieważnisz go w Aplikacji Podatnika. Wtedy wygeneruj nowy i podmień go w OpenKSeF.
+- token wygenerowany przed 1 stycznia 2027 r.: do 30 listopada 2027 r.,
+- nowy token wygenerowany od 1 stycznia 2027 r.: najwyżej 365 dni, a gdy nie podano okresu, 90 dni.
+
+Token nie odnawia się sam. Przed końcem ważności wygeneruj nowy i podmień go w OpenKSeF. Tokeny testowe: [Ważność tokenu na KSeF TEST](instalacja/wyprobuj-na-ksef-test#ważność-tokenu-na-ksef-test). Zamiast tokenu możesz użyć [certyfikatu KSeF](certyfikat-ksef#ważność-i-odnowienie).
+
+Token przestaje działać także wtedy, gdy unieważnisz go w Aplikacji Podatnika. Wtedy wygeneruj nowy i podmień go w OpenKSeF.
 
 ## Źródła
 
