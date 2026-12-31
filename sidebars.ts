@@ -23,6 +23,7 @@ const sidebars: SidebarsConfig = {
     'wystawianie-faktur',
     'korekty',
     'zaliczki-i-rozliczenia',
+    'remanent',
     'powiadomienia-push',
     'aplikacja-mobilna',
     {

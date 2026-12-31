@@ -29,6 +29,7 @@ OpenKSeF jest przeznaczony dla:
 | **Synchronizacja faktur** | Automatyczne pobieranie faktur otrzymanych i sprzedażowych z KSeF w tle, ręczna i pełna resynchronizacja |
 | **Otrzymane faktury** | Termin płatności, filtr Nieopłacone, szczegóły z pozycjami, status płatności, dane do przelewu i kod QR -- zobacz [Otrzymane faktury](faktury) |
 | **Wystawianie faktur** | Faktury VAT wysyłane do KSeF z portalu, XML, UPO i PDF z kodem KOD I. Także [korekty](korekty), [zaliczki i rozliczenia](zaliczki-i-rozliczenia). Zobacz [Wystawianie faktur](wystawianie-faktur) |
+| **Remanent** | Spis z natury z pozycji faktur zakupu, z wydrukiem do podpisu. Od wersji 0.0.44, tylko w portalu -- zobacz [Remanent](remanent) |
 | **Portal webowy** | React SPA ze stroną Start, listami otrzymanych i wystawionych faktur, zarządzaniem firmami |
 | **Aplikacja mobilna** | .NET MAUI z powiadomieniami push. Android: plik APK na GitHubie, Google Play i iPhone jeszcze nie |
 | **Multi-tenant** | Wiele firm na jednej instancji. Firma widoczna tylko dla osób z dostępem, z rolami i zaproszeniami e-mail -- zobacz [Wspólne firmy](wspolne-firmy) |

@@ -22,6 +22,8 @@ Każda osoba ma w firmie jedną rolę. Osoba, która dodała firmę, jest jej **
 | Szkic faktury wystawianej | tak | tak | tak | tak |
 | Wystawienie faktury i wysłanie jej do KSeF | tak | tak | tak | nie |
 | [Eksport faktur](faktury#eksport-faktur) (od wersji 0.0.41) | tak | tak | tak | nie |
+| [Remanent](remanent) (od wersji 0.0.44): tworzenie, oznaczanie, wydruk | tak | tak | tak | tak |
+| Zamknięcie i ponowne otwarcie remanentu, usunięcie szkicu | tak | tak | tak | nie |
 | **Pełna resynchronizacja** | tak | tak | nie | nie |
 | Zapisanie, zmiana i usunięcie tokenu lub certyfikatu KSeF | tak | tak | nie | nie |
 | Edycja **Dane firmy** (nazwa, e-mail do powiadomień) i **Dane do faktur** | tak | tak | nie | nie |
@@ -192,4 +194,4 @@ Firmy o tym samym NIP dodane przed v0.0.29 działają dalej bez zmian. Każda ma
 
 ## Historia zmian
 
-Instancja zapisuje, kto i kiedy zaprosił, nadał dostęp, przyjął zaproszenie, zmienił rolę, usunął osobę lub opuścił firmę, odwołał lub ponownie wysłał zaproszenie, usunął adres e-mail do powiadomień, zapisał lub usunął token, oznaczył fakturę jako opłaconą, przejął firmę tokenem KSeF (z kodami uprawnień tokenu, bez samego tokenu) oraz pobrał eksport faktur. Od wersji 0.0.42 Właściciel i Administrator widzą historię w portalu, w sekcji **Historia zmian** na stronie firmy. Księgowy i Pracownik jej nie widzą. Sekcja pokazuje datę, osobę, zdarzenie i szczegóły, po 50 wpisów, starsze pod **Pokaż starsze**. Zobacz [Polityka prywatności](polityka-prywatnosci).
+Instancja zapisuje, kto i kiedy zaprosił, nadał dostęp, przyjął zaproszenie, zmienił rolę, usunął osobę lub opuścił firmę, odwołał lub ponownie wysłał zaproszenie, usunął adres e-mail do powiadomień, zapisał lub usunął token, oznaczył fakturę jako opłaconą, przejął firmę tokenem KSeF (z kodami uprawnień tokenu, bez samego tokenu) oraz pobrał eksport faktur, a od wersji 0.0.44 zamknął, ponownie otworzył lub usunął remanent. Od wersji 0.0.42 Właściciel i Administrator widzą historię w portalu, w sekcji **Historia zmian** na stronie firmy. Księgowy i Pracownik jej nie widzą. Sekcja pokazuje datę, osobę, zdarzenie i szczegóły, po 50 wpisów, starsze pod **Pokaż starsze**. Zobacz [Polityka prywatności](polityka-prywatnosci).

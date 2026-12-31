@@ -55,6 +55,7 @@ docs/
   wystawianie-faktur.md       # Dane do faktur, numeracja (serie FV, KOR, ZAL, PRO), wystawianie, Pobierz z NIP (limit MF), ostatni nabywcy, podpowiedzi pozycji, szablony, Kopiuj jako nową, statusy, XML/UPO/PDF, proforma, odrzucona faktura, ograniczenia
   korekty.md                  # Korekty: kiedy, jak, przyczyna, typ korekty, do zera, błędny NIP (Podręcznik 1.6.4), dane nabywcy, waluta, numeracja KOR
   zaliczki-i-rozliczenia.md   # Zamówienie, ZAL, kolejna i ostatnia zaliczka, ROZ, ROZ na 0,00, KOR_ZAL, KOR_ROZ, numeracja ZAL
+  remanent.md                 # Remanent: krok po kroku, role, reguła ceny (skok 20%), netto/brutto, co sprawdzić ręcznie, przepisy KPiR
   powiadomienia-push.md       # Push notifications (SignalR, relay, Firebase, email)
   aplikacja-mobilna.md        # Logowanie, parowanie kodem, zgoda na powiadomienia, motyw, Zapłać, blokada aplikacji, build
   o-projekcie.md              # AI disclaimer, self-hosting, odpowiedzialność
@@ -75,7 +76,7 @@ docs/
 
 ### Screenshoty
 
-`static/img/screenshots/portal/` -- screeny portalu webowego do dokumentacji (strona logowania, weryfikacja dwuetapowa: włączenie, kody zapasowe, kod; Ustawienia > Bezpieczeństwo, reset weryfikacji, dashboard, admin-setup kroki 1-6, administrator danych: kreator, ustawienia, baner, strona Prywatność, lista faktur, szczegóły, pozycje, opłacona, QR, bez QR; wystawianie: dane do faktur, szkic B2B i B2C, Wysyłanie, Przyjęta, PDF z KOD I, Odrzucona, okres numeru, 440, lista; parowanie: Zalogować telefon?, Telefon zalogowany; kod zapasowy), tylko jasny motyw
+`static/img/screenshots/portal/` -- screeny portalu webowego do dokumentacji (strona logowania, weryfikacja dwuetapowa: włączenie, kody zapasowe, kod; Ustawienia > Bezpieczeństwo, reset weryfikacji, dashboard, admin-setup kroki 1-6, administrator danych: kreator, ustawienia, baner, strona Prywatność, lista faktur, szczegóły, pozycje, opłacona, QR, bez QR; wystawianie: dane do faktur, szkic B2B i B2C, Wysyłanie, Przyjęta, PDF z KOD I, Odrzucona, okres numeru, 440, lista; remanent: szkic; parowanie: Zalogować telefon?, Telefon zalogowany; kod zapasowy), tylko jasny motyw
 `static/img/screenshots/home/` -- screeny na stronę główną (start, start na telefonie, lista, płatność), jasny i ciemny motyw
 
 `static/img/screenshots/mobile/` -- screeny aplikacji mobilnej (ekran logowania 1.0.9; Zapłać: szczegóły, kod QR, bez kodu QR 1.0.12). Portal: `mobile-setup.png` (strona Telefon, karta Zaloguj telefon kodem)
