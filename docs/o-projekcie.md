@@ -77,4 +77,9 @@ Jeśli uruchamiasz OpenKSeF z dostępem z internetu:
 - Backend + Portal: [github.com/open-ksef/open-ksef](https://github.com/open-ksef/open-ksef)
 - Aplikacja mobilna: [github.com/open-ksef/open-ksef-mobile](https://github.com/open-ksef/open-ksef-mobile)
 - Dokumentacja: [github.com/open-ksef/open-ksef-doc](https://github.com/open-ksef/open-ksef-doc)
-- Błędy i pomysły: [openksef@proton.me](mailto:openksef@proton.me)
+- Błędy i pomysły: GitHub Issues, [portal i serwer](https://github.com/open-ksef/open-ksef/issues), [aplikacja mobilna](https://github.com/open-ksef/open-ksef-mobile/issues), [dokumentacja](https://github.com/open-ksef/open-ksef-doc/issues)
+- Luki bezpieczeństwa: nie zgłaszaj ich publicznie, napisz na [openksef@proton.me](mailto:openksef@proton.me)
+
+:::warning[Zgłoszenia są publiczne]
+Nie wklejaj do nich faktur, numerów NIP, tokenów KSeF ani haseł. Zasłoń te dane także na zrzutach ekranu i w logach.
+:::

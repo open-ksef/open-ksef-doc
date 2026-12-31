@@ -5,7 +5,7 @@ title: Polityka prywatności
 
 # Polityka prywatności
 
-*Ostatnia aktualizacja: 24 listopada 2026 r.*
+*Ostatnia aktualizacja: 31 grudnia 2026 r.*
 
 OpenKSeF to oprogramowanie z publicznie dostępnym kodem źródłowym do synchronizacji i przeglądania faktur z Krajowego Systemu e-Faktur (KSeF) oraz do wystawiania faktur. Ta polityka opisuje, jakie dane są przetwarzane w instancji OpenKSeF i jak są chronione.
 
@@ -65,9 +65,18 @@ Jeśli jesteś nabywcą i Twoje dane znalazły się na fakturze wystawionej w Op
 - Szablon zapisany przez użytkownika firmy: nazwa szablonu, dane nabywcy (jak wyżej, także osoby prywatnej), pozycje, metoda i termin płatności, waluta
 - Lista **Ostatni nabywcy** i podpowiedzi pozycji nie są osobnym zbiorem danych. Powstają z faktur wystawionych i przyjętych w KSeF
 
+### Remanenty
+
+Od wersji 0.0.44, gdy użytkownik firmy utworzy remanent (spis z natury):
+
+- Data spisu, okres zakupów, rodzaj cen (netto lub brutto), nazwa firmy na wydruku, daty utworzenia i zamknięcia
+- Pozycje: nazwa towaru, jednostka, ilość, ceny, dostawca, a przy towarze obcym jego właściciel wpisany przez użytkownika
+- Kopia danych z faktur zakupu użytych w remanencie: numer i data faktury, nazwa i NIP dostawcy, ilość, cena
+- Remanent nie zapisuje, kto wpisał ilości. Zamknięcie, ponowne otwarcie i usunięcie trafia do historii zmian
+
 ### Historia zmian w firmie
 
-- Kto (identyfikator, adres e-mail oraz imię i nazwisko z chwili zdarzenia), kiedy i co zrobił: oznaczenie faktury jako opłaconej lub nieopłaconej, zapisanie lub usunięcie tokenu albo certyfikatu KSeF, zaproszenie, ponowne wysłanie, odwołanie i przyjęcie zaproszenia, nadanie dostępu, zmiana roli, usunięcie z firmy lub jej opuszczenie, usunięcie adresu e-mail do powiadomień, przejęcie firmy tokenem KSeF (kody uprawnień tokenu i numer operacji uwierzytelnienia w KSeF, bez tokenu), od wersji 0.0.41 pobranie eksportu faktur (okres, rodzaje i liczba faktur), wraz z osobą, której to dotyczy (identyfikator, adres e-mail albo oba)
+- Kto (identyfikator, adres e-mail oraz imię i nazwisko z chwili zdarzenia), kiedy i co zrobił: oznaczenie faktury jako opłaconej lub nieopłaconej, zapisanie lub usunięcie tokenu albo certyfikatu KSeF, zaproszenie, ponowne wysłanie, odwołanie i przyjęcie zaproszenia, nadanie dostępu, zmiana roli, usunięcie z firmy lub jej opuszczenie, usunięcie adresu e-mail do powiadomień, przejęcie firmy tokenem KSeF (kody uprawnień tokenu i numer operacji uwierzytelnienia w KSeF, bez tokenu), od wersji 0.0.41 pobranie eksportu faktur (okres, rodzaje i liczba faktur), od wersji 0.0.44 zamknięcie, ponowne otwarcie i usunięcie remanentu (data spisu), wraz z osobą, której to dotyczy (identyfikator, adres e-mail albo oba)
 - Reset weryfikacji dwuetapowej przez administratora instancji: kto go wykonał i czyje konto dotyczył (identyfikatory i adresy e-mail)
 - Właściciel i Administrator firmy widzą historię w portalu (data, osoba, zdarzenie, szczegóły). Właściciel instancji może ją odczytać także z bazy danych
 
@@ -95,11 +104,12 @@ Jeśli jesteś nabywcą i Twoje dane znalazły się na fakturze wystawionej w Op
 | Dane wystawionej faktury, w tym nabywcy będącego osobą prywatną | Wystawienie faktury i wysłanie jej do KSeF | Obowiązek prawny (art. 6 ust. 1 lit. c RODO, art. 106e ustawy o VAT) |
 | Kopia wystawionej faktury w instancji | Podgląd faktury, pobieranie plików, wyjaśnienie numeracji | Prawnie uzasadniony interes sprzedawcy (art. 6 ust. 1 lit. f RODO) |
 | Szablon faktury z danymi nabywcy | Szybsze wystawianie kolejnych faktur temu samemu nabywcy | Prawnie uzasadniony interes sprzedawcy (art. 6 ust. 1 lit. f RODO) |
+| Remanent, w tym dane dostawców i właścicieli towarów obcych | Sporządzenie, wydruk i późniejsze sprawdzenie spisu z natury | Prawnie uzasadniony interes właściciela firmy (art. 6 ust. 1 lit. f RODO) |
 | Token i identyfikator urządzenia; od wersji 1.0.12 na Androidzie także identyfikator instalacji Firebase, wersja aplikacji i identyfikator klienta | Dostarczanie powiadomień push | Zgoda (art. 6 ust. 1 lit. a RODO) |
 | Identyfikator instalacji Firebase, wersja aplikacji, identyfikator klienta (Android, tylko wersje 1.0.11 i starsze) | Działanie biblioteki Firebase, przez którą przychodzą powiadomienia push | Prawnie uzasadniony interes wydawcy aplikacji (art. 6 ust. 1 lit. f RODO) |
 | Adres e-mail do powiadomień (per firma) | Wysyłanie powiadomień e-mail o nowych fakturach | Umowa (art. 6 ust. 1 lit. b RODO) |
 | Kopia e-maila, imienia i nazwiska, role i dostęp do firm | Pokazanie, kto ma dostęp do firmy i kto oznaczył fakturę jako opłaconą; kontrola uprawnień | Umowa (art. 6 ust. 1 lit. b RODO) |
-| Historia zmian w firmie | Ustalenie, kto i kiedy zmienił status płatności, token KSeF lub dostęp do firmy albo pobrał eksport faktur, oraz bezpieczeństwo konta | Prawnie uzasadniony interes właściciela firmy i instancji (art. 6 ust. 1 lit. f RODO) |
+| Historia zmian w firmie | Ustalenie, kto i kiedy zmienił status płatności, token KSeF lub dostęp do firmy, pobrał eksport faktur albo zamknął, otworzył lub usunął remanent, oraz bezpieczeństwo konta | Prawnie uzasadniony interes właściciela firmy i instancji (art. 6 ust. 1 lit. f RODO) |
 | Zaproszenia do firmy | Nadanie dostępu do firmy osobie wskazanej przez zapraszającego; ochrona przed nadużyciem (limit zaproszeń) | Prawnie uzasadniony interes właściciela firmy (art. 6 ust. 1 lit. f RODO) |
 | Logi techniczne serwera (identyfikator, e-mail, NIP, adres IP, adresy stron) | Działanie i bezpieczeństwo instancji, wykrywanie błędów i nadużyć | Prawnie uzasadniony interes właściciela instancji (art. 6 ust. 1 lit. f RODO) |
 | Korespondencja w sprawie usunięcia konta | Realizacja prośby i wykazanie, że została zrealizowana | Obowiązek prawny (art. 6 ust. 1 lit. c w zw. z art. 12, art. 17 i art. 5 ust. 2 RODO) |
@@ -157,6 +167,7 @@ W wersjach do 1.0.5 przełącznik nie wyłącza powiadomień, a aplikacja rejest
 - Tokeny i certyfikaty KSeF (z kluczem prywatnym) są szyfrowane w bazie danych (AES-256-GCM).
 - Kopia e-maila, imienia i nazwiska jest przechowywana, dopóki nie usuniemy konta (sekcja 8). Dostęp do firmy znika po jej opuszczeniu, usunięciu z firmy albo usunięciu firmy.
 - Szablony faktur są przechowywane, dopóki użytkownik firmy ich nie usunie albo dopóki istnieje firma. Usunięcie firmy usuwa jej szablony.
+- Remanenty są przechowywane, dopóki użytkownik firmy ich nie usunie albo dopóki istnieje firma. OpenKSeF nie usuwa ich automatycznie. Usunięcie firmy usuwa jej remanenty, więc wcześniej zachowaj podpisane wydruki. Usunięcie faktury nie zmienia zamkniętego remanentu, bo ma on własną kopię danych.
 - Zaproszenia, także wygasłe, odwołane i przyjęte, są przechowywane, dopóki istnieje firma. Usunięcie firmy usuwa jej zaproszenia.
 - Logi techniczne serwera w domyślnej konfiguracji OpenKSeF mają ograniczony rozmiar i nadpisują się same. Szczegóły w sekcji 8.
 - Historia zmian w firmie zostaje, dopóki istnieje firma. Nie ma ustalonego terminu jej usunięcia. Po usunięciu firmy jej historia zostaje już bez powiązania z nią, razem z identyfikatorami, imionami i nazwiskami oraz adresami e-mail osób, które w niej występują. Wpisy bez powiązania z firmą, czyli historia usuniętych firm i historia resetów weryfikacji dwuetapowej, są usuwane automatycznie po 12 miesiącach od zdarzenia, nie od usunięcia firmy. Wpisy starsze niż 12 miesięcy znikają więc wkrótce po usunięciu firmy. Wcześniej historię usuwa właściciel instancji na żądanie (sekcja 8) albo z własnej decyzji.
@@ -190,12 +201,13 @@ Aby usunąć konto w OpenKSeF i powiązane z nim dane, wyślij prośbę e-mailem
 
 Prośby realizujemy ręcznie. Odpowiadamy w ciągu miesiąca.
 
-**Co usuwamy:** konto (e-mail, imię i nazwisko, identyfikator) i jego kopię w instancji, dostęp do firm innych osób, zarejestrowane urządzenia oraz firmy dodane z tego konta z tokenem lub certyfikatem KSeF, fakturami otrzymanymi, danymi do faktur, fakturami wystawionymi, szablonami faktur i zaproszeniami, z wyjątkami poniżej. Jeśli z takiej firmy korzystają też inne osoby albo jesteś jedynym właścicielem firmy, z której korzystają inni, przed usunięciem skontaktujemy się z Tobą: usunięcie firmy odebrałoby ją także im. Usuwamy też firmy dodane z innego konta, do których nikt poza Tobą nie ma dostępu, z tymi samymi danymi i wyjątkami. Przed usunięciem wymienimy je w osobnej wiadomości i usuniemy je dopiero po Twoim potwierdzeniu.
+**Co usuwamy:** konto (e-mail, imię i nazwisko, identyfikator) i jego kopię w instancji, dostęp do firm innych osób, zarejestrowane urządzenia oraz firmy dodane z tego konta z tokenem lub certyfikatem KSeF, fakturami otrzymanymi, danymi do faktur, fakturami wystawionymi, szablonami faktur, remanentami i zaproszeniami, z wyjątkami poniżej. Jeśli z takiej firmy korzystają też inne osoby albo jesteś jedynym właścicielem firmy, z której korzystają inni, przed usunięciem skontaktujemy się z Tobą: usunięcie firmy odebrałoby ją także im. Usuwamy też firmy dodane z innego konta, do których nikt poza Tobą nie ma dostępu, z tymi samymi danymi i wyjątkami. Przed usunięciem wymienimy je w osobnej wiadomości i usuniemy je dopiero po Twoim potwierdzeniu.
 
 **Zaproszenie bez konta:** jeśli ktoś zaprosił Twój adres e-mail, a nie masz konta, możesz poprosić o usunięcie zaproszenia i Twojego adresu z historii zmian firmy, tak samo jak o usunięcie konta.
 
 **Co może zostać:**
 
+- Remanenty firmy, która zostaje, bo korzystają z niej inne osoby. Nie ma w nich danych Twojego konta, chyba że są w nazwie firmy albo ktoś wpisał je w treść, na przykład jako właściciela towaru.
 - Faktura przyjęta na środowisku PRODUKCJA zostaje w KSeF przez okres podany w sekcji 6. Nikt nie może jej stamtąd usunąć. Jej kopię w instancji możemy zachować razem z danymi firmy, do której należy (NIP, nazwa, dane sprzedawcy), i napiszemy o tym w odpowiedzi.
 - W historii zmian (sekcja 2), także firm usuniętych razem z kontem, zostają czynność, data i jej przedmiot (np. rola, identyfikator faktury), bez Twojego identyfikatora, imienia i nazwiska oraz adresu e-mail, także jako osoby zaproszonej lub usuniętej z firmy. Faktura oznaczona przez Ciebie jako opłacona zostaje opłacona, bez informacji, kto ją oznaczył.
 - Dane w kopiach zapasowych właściciela instancji, do czasu usunięcia tych kopii.
