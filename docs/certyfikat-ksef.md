@@ -10,7 +10,7 @@ Logowanie certyfikatem KSeF działa od następnego wydania po v0.0.12. W v0.0.12
 
 OpenKSeF może logować się do KSeF certyfikatem KSeF zamiast tokenem. Token zostaje domyślnym sposobem. Certyfikat to zapasowa droga, gdy nie masz tokenu albo token przestanie działać.
 
-Dlaczego teraz: według Ministerstwa Finansów Aplikacja Podatnika KSeF 2.0 obsługuje „generowanie i obsługę tokenów (do 31 grudnia 2026 r.)”. Obowiązujące rozporządzenie dopuszcza logowanie tokenem do 31 grudnia 2026 r. Ministerstwo zapowiedziało, że tokeny zostaną utrzymane bezterminowo, a rozporządzenie zostanie znowelizowane ([Certyfikaty KSeF](https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/certyfikaty-ksef/), sekcja „Certyfikaty KSeF a tokeny”, zmodyfikowano 01.09.2026). Do czasu nowelizacji obowiązuje termin 31 grudnia 2026 r. Certyfikat KSeF jest stałą metodą logowania i nie zależy od tych zmian. Możesz go przygotować już teraz, póki token działa.
+Logowanie tokenem działa także po 2026 roku, ale token ma krótszy termin ważności. Token wygenerowany przed 1 stycznia 2027 r. jest ważny do 30 listopada 2027 r., a nowy najwyżej 365 dni, domyślnie 90 dni ([Dz.U. 2026 poz. 1771](https://api.sejm.gov.pl/eli/acts/DU/2026/1771/text.pdf)). Certyfikat jest ważny do 2 lat: [Ważność i odnowienie](#ważność-i-odnowienie).
 
 ## Wygeneruj certyfikat
 
@@ -18,7 +18,7 @@ Dlaczego teraz: według Ministerstwa Finansów Aplikacja Podatnika KSeF 2.0 obs�
    - produkcja: [ap.ksef.mf.gov.pl](https://ap.ksef.mf.gov.pl),
    - demo: [ap-demo.ksef.mf.gov.pl](https://ap-demo.ksef.mf.gov.pl),
    - test: [ap-test.ksef.mf.gov.pl](https://ap-test.ksef.mf.gov.pl).
-2. Zaloguj się Węzłem krajowym (Profil Zaufany, e-dowód, mObywatel), podpisem kwalifikowanym albo pieczęcią kwalifikowaną firmy. Tokenem nie złożysz wniosku o certyfikat. Na środowisku test wystarczy logowanie testowe fikcyjnym NIP-em: [Wypróbuj na KSeF TEST](instalacja/wyprobuj-na-ksef-test#token-na-ksef-test-po-2026-roku).
+2. Zaloguj się Węzłem krajowym (Profil Zaufany, e-dowód, mObywatel), podpisem kwalifikowanym albo pieczęcią kwalifikowaną firmy. Tokenem nie złożysz wniosku o certyfikat. Na środowisku test wystarczy logowanie testowe fikcyjnym NIP-em: [Wypróbuj na KSeF TEST](instalacja/wyprobuj-na-ksef-test#ważność-tokenu-na-ksef-test).
 3. Złóż wniosek o certyfikat typu **Uwierzytelnianie** (w dokumentacji MF: typ 1, w API: `Authentication`). Nie wybieraj typu **Offline**: nie pozwala się zalogować.
 4. Podczas wniosku Aplikacja Podatnika wygeneruje klucz prywatny i zapisze go na Twoim komputerze. Zachowaj plik klucza i jego hasło: bez nich certyfikatu nie użyjesz.
 5. Po wydaniu certyfikatu pobierz go w Aplikacji Podatnika.
@@ -96,4 +96,4 @@ Certyfikatu `.pfx` zapisanego przed wydaniem z logowaniem certyfikatem nie da si
 - [Podręcznik KSeF 2.0, cz. I](https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf), rozdz. 2.5 (Ministerstwo Finansów, sierpień 2026)
 - [Aplikacja Podatnika KSeF 2.0](https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/) (Ministerstwo Finansów)
 - [Certyfikaty KSeF](https://github.com/CIRFMF/ksef-docs/blob/main/certyfikaty-KSeF.md) i [Uwierzytelnianie](https://github.com/CIRFMF/ksef-docs/blob/main/uwierzytelnianie.md) (dokumentacja API KSeF 2.0)
-- [Dz.U. 2025 poz. 1815](https://api.sejm.gov.pl/eli/acts/DU/2025/1815/text.pdf), § 13 ust. 1 pkt 1 (termin logowania tokenem)
+- [Dz.U. 2026 poz. 1771](https://api.sejm.gov.pl/eli/acts/DU/2026/1771/text.pdf) (ważność tokenów)
